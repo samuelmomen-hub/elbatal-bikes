@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>البطل للدراجات | Elbatal Bikes</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#111}
+header{background:#111;color:#fff;padding:25px 15px;text-align:center}
+header h1{margin:0;font-size:32px;color:#ffcc00}
+header p{margin:8px 0 0}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:15px}
+a.btn{padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:bold}
+.whats{background:#25D366;color:#fff}
+.call{background:#ffcc00;color:#000}
+section{padding:20px 15px;max-width:900px;margin:auto}
+.box{background:#fff;padding:18px;border-radius:15px;margin-bottom:15px;text-align:center;box-shadow:0 2px 10px #00000010}
+.box h3{margin:5px 0}
+footer{background:#111;color:#fff;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>🚲 البطل للدراجات</h1>
+<p>أفضل عجل في الأقصر - بيع - صيانة - قطع غيار</p>
+<p>📍 شارع الحجاجية بجوار جميل الاسيوطي للاخشاب - الأقصر</p>
+<div class="btns">
+<a class="btn whats" href="https://wa.me/201279488261">واتساب: 01279488261</a>
+<a class="btn call" href="tel:01285556794">اتصل: 01285556794 📞</a>
+</div>
+</header>
+<section>
+<h2 style="text-align:center">عجلنا 🔥</h2>
+<div class="box">
+<h3>عجلة أطفال مقاس 20</h3>
+<p>مناسبة من سن 6 لـ 10 سنين - متينة وشكل شيك</p>
+<a class="btn whats" href="https://wa.me/201279488261?text=عايز%20اسأل%20عن%20سعر%20عجلة%20اطفال%20مقاس%2020">اسأل عن السعر واتساب</a>
+</div>
+<div class="box">
+<h3>عجلة شبابي ترينكس M500 مقاس 26</h3>
+<p>سرعات شيمانو - فرامل قوية - للشباب والشغل</p>
+<a class="btn whats" href="https://wa.me/201279488261?text=عايز%20اسأل%20عن%20سعر%20عجلة%20ترينكس%20M500">اسأل عن السعر واتساب</a>
+</div>
+<div class="box">
+<h3>عجلة سباق رود مقاس 28</h3>
+<p>خفيفة وسريعة - للناس اللي بتحب الجري والمسافات</p>
+<a class="btn whats" href="https://wa.me/201279488261?text=عايز%20اسأل%20عن%20سعر%20عجلة%20سباق">اسأل عن السعر واتساب</a>
+</div>
+<div class="box">
+<h3>عجلة بناتي مقاس 24</h3>
+<p>شكل جميل وألوان كتير - مريحة جدا</p>
+<a class="btn whats" href="https://wa.me/201279488261?text=عايز%20اسأل%20عن%20سعر%20عجلة%20بناتي">اسأل عن السعر واتساب</a>
+</div>
+<div class="box">
+<h3>عجلة فونيكس مقاس 26</h3>
+<p>عملية وتستحمل - أفضل قيمة مقابل السعر</p>
+<a class="btn whats" href="https://wa.me/201279488261?text=عايز%20اسأل%20عن%20سعر%20عجلة%20فونيكس">اسأل عن السعر واتساب</a>
+</div>
+</section>
+<footer>
+<p>البطل للدراجات - شارع الحجاجية بجوار جميل الاسيوطي للاخشاب - الأقصر</p>
+<p>📞 01285556794 - واتساب 01279488261</p>
+</footer>
+</body>
+</html>
